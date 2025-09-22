@@ -1,0 +1,297 @@
+/* Reset dasar */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #0a192f;
+  color: #ccd6f6;
+  line-height: 1.6;
+}
+
+/* Container */
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: auto;
+  padding: 80px 0;
+}
+
+/* Header */
+header {
+  height: 60px;              
+  background: #0a192f;      
+  display: flex;
+  align-items: center;       
+  position: fixed;           
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar ul {
+  display: flex;
+  list-style: none;
+}
+
+.navbar li {
+  margin-left: 30px;
+}
+
+.navbar a {
+  color: #8892b0;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: #64ffda;
+}
+
+.resume-button {
+  padding: 8px 16px;
+  border: 1px solid #64ffda;
+  color: #64ffda;
+  border-radius: 5px;
+  font-size: 14px;
+  text-decoration: none;
+  margin-left: 20px;
+  transition: 0.3s;
+}
+
+.resume-button:hover {
+  background-color: rgba(100, 255, 218, 0.1);
+}
+
+/* Hero Section */
+.hero {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 100px 20px;
+  background-color: #0a192f;
+  padding-top: 120px;
+}
+
+.hero h1 {
+  color: #64ffda;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.hero h2 {
+  font-size: 60px;
+  font-weight: bold;
+  color: #ccd6f6;
+  margin-bottom: 1px;
+}
+
+.hero h3 {
+  font-size: 40px;
+  font-weight: bold;
+  color: #8892b0;
+  margin-bottom: 30px;
+}
+
+.hero p {
+  color: #8892b0;
+  max-width: 600px;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.hero .highlight-link {
+  color: #64ffda;
+  text-decoration: none;
+}
+
+.hero .cta-button {
+  margin-top: 40px;
+  display: inline-block;
+  padding: 14px 28px;
+  color: #64ffda;
+  border: 1px solid #64ffda;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.hero .cta-button:hover {
+  background-color: rgba(100, 255, 218, 0.1);
+}
+
+/* Sidebar Social Icons */
+.social-sidebar {
+  position: fixed;
+  left: 30px;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.social-sidebar a {
+  color: #8892b0;
+  text-decoration: none;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+.social-sidebar a:hover {
+  color: #64ffda;
+}
+
+.social-sidebar::after {
+  content: "";
+  width: 1px;
+  height: 80px;
+  background-color: #8892b0;
+  margin-top: 20px;
+}
+
+.section {
+  padding: 4rem 2rem;
+  background-color: #0a192f;
+  color: #ccd6f6;
+}
+
+.section-title {
+  font-size: 1.5rem;
+  color: #64ffda;
+  margin-bottom: 2rem;
+}
+
+.timeline {
+  border-left: 2px solid #64ffda;
+  padding-left: 1.5rem;
+}
+
+.timeline-item {
+  margin-bottom: 2rem;
+  position: relative;
+}
+
+.year {
+  position: absolute;
+  left: -3rem;
+  top: 0;
+  font-size: 1rem;
+  color: #64ffda;
+  font-weight: bold;
+}
+
+.content {
+  background-color: #112240;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(100, 255, 218, 0.1);
+}
+
+/* Right email */
+.email-sidebar {
+  position: fixed;
+  right: 30px;
+  bottom: 0;
+  writing-mode: vertical-rl;
+  color: #8892b0;
+  font-size: 14px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.email-sidebar:hover {
+  color: #64ffda;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero h2 {
+    font-size: 40px;
+  }
+
+  .hero h3 {
+    font-size: 36px;
+  }
+
+  .social-sidebar, .email-sidebar {
+    display: none;
+  }
+}
+
+.contact-section {
+  padding: 4rem 2rem;
+  background-color: #0a192f;
+  color: #ccd6f6;
+}
+
+.section-title {
+  font-size: 1.5rem;
+  color: #64ffda;
+  margin-bottom: 2rem;
+}
+
+form {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #8892b0;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 5px;
+  background-color: #112240;
+  color: #ccd6f6;
+  font-size: 1rem;
+}
+
+input:focus, textarea:focus {
+  outline: 2px solid #64ffda;
+}
+
+.send-button {
+  background-color: #64ffda;
+  color: #0a192f;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.send-button:hover {
+  background-color: #52e0c4;
+}
+
+.form-status {
+  margin-top: 1rem;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #64ffda;
+}
